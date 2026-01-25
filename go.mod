@@ -29,5 +29,3 @@ require (
 	golang.org/x/time v0.14.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
-
-replace github.com/xtls/xray-core => github.com/GoAsyncFunc/xray-core v0.0.0-20260118054307-7ff06f65eccd
