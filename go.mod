@@ -3,7 +3,7 @@ module github.com/GoAsyncFunc/server-hysteria
 go 1.25.6
 
 require (
-	github.com/GoAsyncFunc/uniproxy v0.0.6
+	github.com/GoAsyncFunc/uniproxy v0.0.8
 	github.com/apernet/hysteria/core/v2 v2.7.0
 	github.com/apernet/hysteria/extras/v2 v2.7.0
 	github.com/sirupsen/logrus v1.9.4

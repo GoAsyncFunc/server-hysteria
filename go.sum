@@ -1,5 +1,5 @@
-github.com/GoAsyncFunc/uniproxy v0.0.6 h1:jK6tLn99CJheiTAdcUovvc5zMrjgvHJ3gK1ufH5iiEM=
-github.com/GoAsyncFunc/uniproxy v0.0.6/go.mod h1:GlFRQLrcVD0wMl19AdsbVNNhUJI8Yt2M77GBHyXvJ20=
+github.com/GoAsyncFunc/uniproxy v0.0.8 h1:665tVnh6jQBpnjtMmfJKWHRiypirxw6Z7jUpvejZsyw=
+github.com/GoAsyncFunc/uniproxy v0.0.8/go.mod h1:FoRXvt0AqcGmAx99RPjbcml3Yo4ARtpgEZJlv4WL99o=
 github.com/apernet/hysteria/core/v2 v2.7.0 h1:33ZyT5699WMDKJ5c+wj81T9voyysWC0t0zt+0oZrLRg=
 github.com/apernet/hysteria/core/v2 v2.7.0/go.mod h1:C9d4xzzMCM00QUF33EO+XUVQAbrG8biBL4nD0Q5cL6k=
 github.com/apernet/hysteria/extras/v2 v2.7.0 h1:WlJFDLy6pnTUBndcisZkcxdEQ+RXKiO2gubxZZ73E3c=
